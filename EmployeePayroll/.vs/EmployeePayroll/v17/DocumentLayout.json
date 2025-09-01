@@ -1,0 +1,313 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\employeepayroll\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|solutionrelative:employeepayroll\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\employeepayroll\\controllers\\employeepayrollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|solutionrelative:employeepayroll\\controllers\\employeepayrollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\employeepayroll\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|solutionrelative:employeepayroll\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF494734-EDCB-4266-8A06-9173DEE90C78}|ManagerLayer\\ManagerLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\managerlayer\\interfaces\\iemployeepayrollmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF494734-EDCB-4266-8A06-9173DEE90C78}|ManagerLayer\\ManagerLayer.csproj|solutionrelative:managerlayer\\interfaces\\iemployeepayrollmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\employeepayroll\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|solutionrelative:employeepayroll\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\employeepayroll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|solutionrelative:employeepayroll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582C6FFC-EE4C-4163-89E8-EDBD4293BAE0}|CommonLayer\\CommonLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\commonlayer\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582C6FFC-EE4C-4163-89E8-EDBD4293BAE0}|CommonLayer\\CommonLayer.csproj|solutionrelative:commonlayer\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\repositorylayer\\services\\employeepayrollrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\services\\employeepayrollrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF494734-EDCB-4266-8A06-9173DEE90C78}|ManagerLayer\\ManagerLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\managerlayer\\services\\employeepayrollmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF494734-EDCB-4266-8A06-9173DEE90C78}|ManagerLayer\\ManagerLayer.csproj|solutionrelative:managerlayer\\services\\employeepayrollmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\repositorylayer\\interfaces\\iemployeepayrollrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\interfaces\\iemployeepayrollrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\repositorylayer\\context\\employeepayrolldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\context\\employeepayrolldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\repositorylayer\\entity\\employeepayrollentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\entity\\employeepayrollentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\repositorylayer\\repositorylayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositorylayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\employeepayroll\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2537E863-D6B2-45DF-B933-C8AF8BE448B0}|EmployeePayroll\\EmployeePayroll.csproj|solutionrelative:employeepayroll\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582C6FFC-EE4C-4163-89E8-EDBD4293BAE0}|CommonLayer\\CommonLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\commonlayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582C6FFC-EE4C-4163-89E8-EDBD4293BAE0}|CommonLayer\\CommonLayer.csproj|solutionrelative:commonlayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF494734-EDCB-4266-8A06-9173DEE90C78}|ManagerLayer\\ManagerLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\managerlayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF494734-EDCB-4266-8A06-9173DEE90C78}|ManagerLayer\\ManagerLayer.csproj|solutionrelative:managerlayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\repositorylayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\gaurav kakad\\onedrive\\desktop\\reinforcement_amtpl_angularapp\\employeepayroll\\repositorylayer\\entity\\employeepayrolldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5514D76-F4C4-4F2B-867E-29B094066FB8}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\entity\\employeepayrolldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeePayroll\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeePayroll\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T19:51:12.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeePayroll\\appsettings.json",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\appsettings.json",
+              "RelativeToolTip": "EmployeePayroll\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-29T07:02:16.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeePayrollController.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Controllers\\EmployeePayrollController.cs",
+              "RelativeDocumentMoniker": "EmployeePayroll\\Controllers\\EmployeePayrollController.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Controllers\\EmployeePayrollController.cs",
+              "RelativeToolTip": "EmployeePayroll\\Controllers\\EmployeePayrollController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:14:42.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\CommonLayer\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "CommonLayer\\Model\\Employee.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\CommonLayer\\Model\\Employee.cs",
+              "RelativeToolTip": "CommonLayer\\Model\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:02:58.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeePayrollManager.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\ManagerLayer\\Services\\EmployeePayrollManager.cs",
+              "RelativeDocumentMoniker": "ManagerLayer\\Services\\EmployeePayrollManager.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\ManagerLayer\\Services\\EmployeePayrollManager.cs",
+              "RelativeToolTip": "ManagerLayer\\Services\\EmployeePayrollManager.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:00:13.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Startup.cs",
+              "RelativeDocumentMoniker": "EmployeePayroll\\Startup.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Startup.cs",
+              "RelativeToolTip": "EmployeePayroll\\Startup.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:28:32.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeePayroll\\Program.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Program.cs",
+              "RelativeToolTip": "EmployeePayroll\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:28:12.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEmployeePayrollManager.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\ManagerLayer\\Interfaces\\IEmployeePayrollManager.cs",
+              "RelativeDocumentMoniker": "ManagerLayer\\Interfaces\\IEmployeePayrollManager.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\ManagerLayer\\Interfaces\\IEmployeePayrollManager.cs",
+              "RelativeToolTip": "ManagerLayer\\Interfaces\\IEmployeePayrollManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:59:40.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeePayrollRepo.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Services\\EmployeePayrollRepo.cs",
+              "RelativeDocumentMoniker": "RepositoryLayer\\Services\\EmployeePayrollRepo.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Services\\EmployeePayrollRepo.cs",
+              "RelativeToolTip": "RepositoryLayer\\Services\\EmployeePayrollRepo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:57:06.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeePayrollDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Entity\\EmployeePayrollDBContext.cs",
+              "RelativeDocumentMoniker": "RepositoryLayer\\Entity\\EmployeePayrollDBContext.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Entity\\EmployeePayrollDBContext.cs",
+              "RelativeToolTip": "RepositoryLayer\\Entity\\EmployeePayrollDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:49:36.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEmployeePayrollRepo.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Interfaces\\IEmployeePayrollRepo.cs",
+              "RelativeDocumentMoniker": "RepositoryLayer\\Interfaces\\IEmployeePayrollRepo.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Interfaces\\IEmployeePayrollRepo.cs",
+              "RelativeToolTip": "RepositoryLayer\\Interfaces\\IEmployeePayrollRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:57:48.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeePayrollDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Context\\EmployeePayrollDBContext.cs",
+              "RelativeDocumentMoniker": "RepositoryLayer\\Context\\EmployeePayrollDBContext.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Context\\EmployeePayrollDBContext.cs",
+              "RelativeToolTip": "RepositoryLayer\\Context\\EmployeePayrollDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:59:00.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeePayrollEntity.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Entity\\EmployeePayrollEntity.cs",
+              "RelativeDocumentMoniker": "RepositoryLayer\\Entity\\EmployeePayrollEntity.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Entity\\EmployeePayrollEntity.cs",
+              "RelativeToolTip": "RepositoryLayer\\Entity\\EmployeePayrollEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:58:19.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RepositoryLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\RepositoryLayer.csproj",
+              "RelativeDocumentMoniker": "RepositoryLayer\\RepositoryLayer.csproj",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\RepositoryLayer.csproj",
+              "RelativeToolTip": "RepositoryLayer\\RepositoryLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-29T05:32:22.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "EmployeePayroll\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\EmployeePayroll\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "EmployeePayroll\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:27:56.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\CommonLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "CommonLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\CommonLayer\\Class1.cs",
+              "RelativeToolTip": "CommonLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:55:28.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\ManagerLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "ManagerLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\ManagerLayer\\Class1.cs",
+              "RelativeToolTip": "ManagerLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T05:37:51.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "RepositoryLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\GAURAV KAKAD\\OneDrive\\Desktop\\Reinforcement_AMTPL_AngularApp\\EmployeePayroll\\RepositoryLayer\\Class1.cs",
+              "RelativeToolTip": "RepositoryLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T05:37:20.283Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
