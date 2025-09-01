@@ -1,0 +1,42 @@
+<div class="container">
+  <h2>Employee Payroll</h2>
+
+  <!-- Add Employee Form -->
+  <form (ngSubmit)="addEmployee()">
+    <input [(ngModel)]="newEmployee.name" name="name" placeholder="Name" required>
+    <input [(ngModel)]="newEmployee.gender" name="gender" placeholder="Gender" required>
+    <input [(ngModel)]="newEmployee.department" name="department" placeholder="Department" required>
+    <input [(ngModel)]="newEmployee.salary" name="salary" type="number" placeholder="Salary" required>
+    <input [(ngModel)]="newEmployee.startDate" name="startDate" type="date" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <hr>
+
+  <!-- Employee List -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Gender</th>
+        <th>Department</th>
+        <th>Salary</th>
+        <th>Start Date</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let emp of employees">
+        <td><input [(ngModel)]="emp.name" /></td>
+        <td><input [(ngModel)]="emp.gender" /></td>
+        <td><input [(ngModel)]="emp.department" /></td>
+        <td><input [(ngModel)]="emp.salary" type="number" /></td>
+        <td><input [(ngModel)]="emp.startDate" type="date" /></td>
+        <td>
+          <button (click)="updateEmployee(emp)">Update</button>
+          <button (click)="deleteEmployee(emp.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

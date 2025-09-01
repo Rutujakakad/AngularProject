@@ -1,0 +1,108 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+
+.navbar {
+  background: #f5f5f5;
+  padding: 15px 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.navbar .logo {
+  font-weight: bold;
+}
+
+.navbar .active {
+  color: #2c82f0;
+  font-weight: bold;
+}
+
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo-section img {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #6ab04c;
+}
+
+
+.container {
+  background: #fff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.container h2 {
+  margin-bottom: 20px;
+}
+
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.search {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.add-btn {
+  padding: 8px 15px;
+  background: #6ab04c;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #4CAF50;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table thead {
+  background: #2c3e50;
+  color: white;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+
+.pagination {
+  text-align: center;
+  padding: 15px;
+  color: #555;
+}
